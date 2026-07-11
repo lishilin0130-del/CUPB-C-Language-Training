@@ -1,0 +1,13 @@
+vfout=data3.bin
+nt=2000
+dt=0.001
+fpeak=30.
+nx=100
+dx=50
+fx=0
+depth=500
+vel=2000
+sx=2500
+nw=150
+df=1
+

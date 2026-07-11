@@ -1,0 +1,12 @@
+nx=500
+nz=500
+dx=2
+dz=2
+nt=2000
+dt=0.0002
+fpeak=30.
+vflag=0
+velfile=vel.bin
+vtmp=2000
+sx=500
+sdepth=500
