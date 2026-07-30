@@ -1,0 +1,16 @@
+vfout=data.bin
+nx=200
+ny=200
+nz=200
+dx=2
+dy=2
+dz=2
+nt=1000
+dt=0.0002
+fpeak=30.
+sx=200
+sy=200
+sdepth=100
+gdepth=100
+vtmp=2000.
+ntsnap=100

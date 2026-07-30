@@ -101,7 +101,7 @@ int main()
 		fprintf(fp,"%f\t%f\n",iw*df,amp);
 	}
 	fclose(fp);
-	
+	return 0;
 }
 
 void *IDFT(int flag,struct complex *ct0,float *rt,int nt,float dt,int nw,float dw)
